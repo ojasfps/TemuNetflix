@@ -1,0 +1,44 @@
+.navbar{
+    background-color: black;
+    /* border: 2px solid red; */
+    min-height: 10vh;
+}
+.left{
+    color: aliceblue;
+    display: flex;
+}
+.leftbar{
+    display: flex;
+    margin-left: 5px;
+}
+.logo{
+    width: 9vw;
+    
+}
+a{
+    margin: 5px;
+}
+.card{
+    height: 255px;
+    width: 25;
+    /* background-color: black; */
+
+}
+.movie_images{
+    margin-left: 5px;
+}
+.bgimage{
+    width: 100vw;
+    height: 120vh;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari, Opera */
+}
+.popular{
+    margin-top: 10px;
+}
